@@ -1,8 +1,8 @@
-# 工业安全辅助系统
+# Industrial Safety Assistant System
 
-Industrial Safety Assistant System
+工业安全辅助系统
 
-This repository contains a runnable demo aligned with your project architecture:
+This repository contains a runnable demo aligned with the project architecture:
 
 - document cleaning
 - markdown chunking
@@ -13,4 +13,4 @@ This repository contains a runnable demo aligned with your project architecture:
 - Flask API
 - step-by-step CLI
 
-For the detailed Chinese manual, see `READMECN.md`.
+See `READMECN.md` for the Chinese operation manual.
