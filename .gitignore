@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+.venv/
+venv/
+.milvus_wsl.pid
+logs/
+.vscode/
+.idea/
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.tar
+*.gz

@@ -1,4 +1,6 @@
-# Safety QA Demo
+# 工业安全辅助系统
+
+Industrial Safety Assistant System
 
 This repository contains a runnable demo aligned with your project architecture:
 
